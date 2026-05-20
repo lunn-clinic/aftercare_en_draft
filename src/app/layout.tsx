@@ -4,18 +4,18 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL("https://lunn-aftercare.local"),
   title: {
-    default: "시술 후 주의사항 | 룬피부과의원",
-    template: "%s | 룬피부과의원",
+    default: "Post-Treatment Care | Lunn Dermatology Clinic",
+    template: "%s | Lunn Dermatology Clinic",
   },
   description:
-    "룬피부과의원 환자분을 위한 시술 후 주의사항 안내. 시술별 회복·관리 포인트를 한 곳에서 확인하세요.",
+    "Post-treatment care information for patients of Lunn Dermatology Clinic. Recovery and care points for each procedure in one place.",
 };
 
 export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="ko" className="h-full">
+    <html lang="en" className="h-full">
       <head>
         <link
           rel="stylesheet"

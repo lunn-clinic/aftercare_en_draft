@@ -1,25 +1,14 @@
 /**
- * 룬피부과 시술 후 주의사항 데이터
- * 출처: 한글 원본.txt (2026-04 원내 전달본)
- *
- * 디벨롭 버전(시기별 phase·시너지·자가체크)은 일절 포함하지 않음.
- * 시술별 번호 매김 안내문만 그대로 옮긴 단순 구조.
- *
- * 메인 화면 그리드 순서 (좌→우, 상→하):
- *   보톡스        | 스킨부스터
- *   색소 레이저   | CO2 레이저
- *   콜라겐 볼륨   | 필러
- *   리프팅 레이저 | 실리프팅
- *   피부관리      | (LUNN 로고 자리)
+ * 룬피부과 시술 후 주의사항 데이터 — EN 버전
  */
 
 export type CategoryKey = "lifting" | "injection" | "laser" | "regeneration";
 
 export const categoryNames: Record<CategoryKey, string> = {
-  lifting: "리프팅·타이트닝",
-  injection: "주사·볼륨",
-  laser: "레이저",
-  regeneration: "재생·관리",
+  lifting: "Lifting & Tightening",
+  injection: "Injection & Volume",
+  laser: "Laser",
+  regeneration: "Regeneration & Care",
 };
 
 export type Treatment = {
@@ -32,132 +21,132 @@ export type Treatment = {
 export const treatments: Treatment[] = [
   {
     slug: "botox",
-    name: "보톡스",
+    name: "Botox",
     category: "injection",
     notes: [
-      "시술 후 멍이나 부종이 일시적으로 나타날 수 있습니다.",
-      "시술 당일 세안과 메이크업은 가능하나 시술 부위의 지압이나 경락 마사지, 스크럽제 사용은 삼가 주세요.",
-      "시술 효과는 주름 및 자갈턱 교정의 경우 1~2주 후부터, 바디(승모근, 종아리 등)는 3~4주 후부터 서서히 나타나기 시작합니다. (개인차 존재)",
-      "사각턱 보톡스의 경우 씹는 힘이 일시적으로 줄어들거나 표정이 어색해질 수 있습니다. 이는 약물이 작용하는 정상적인 과정이며 점차 자연스러워지므로 안심하셔도 됩니다.",
-      "보톡스 시술로 인해 치료하지 않은 주변 근육이 상대적으로 비대해 보일 수 있습니다. 이는 간단한 추가 시술로 교정이 가능하므로 불편함이 있으시다면 내원해 주세요.",
-      "사각턱 보톡스 시술 후 딱딱하거나 질긴 음식 섭취는 당분간 삼가 주세요.",
-      "원활한 회복을 위해 음주, 흡연, 사우나, 찜질방, 수영, 격한 운동은 최소 1주간 삼가 주세요.",
+      "Temporary bruising or swelling may occur after treatment.",
+      "You may cleanse your skin and apply makeup on the day of treatment, but please avoid applying pressure, acupressure, facial massage, and exfoliating scrubs to the treated area.",
+      "Results usually begin to appear within 1–2 weeks for wrinkles and chin dimpling correction, and after 3–4 weeks for body areas such as the trapezius or calves. Individual results may vary.",
+      "After masseter Botox, chewing may feel temporarily weaker, and facial expressions may feel slightly stiff. This is usually temporary as the medication begins to take effect.",
+      "Muscles adjacent to the treated area may appear more prominent after Botox due to the relative reduction in muscle activity. This can often be adjusted with a simple follow-up treatment, so please contact the clinic if you have any concerns.",
+      "After masseter Botox, please avoid hard or chewy foods for the time being.",
+      "To support recovery, please avoid alcohol, smoking, saunas, steam rooms, swimming, and strenuous exercise for at least one week.",
     ],
   },
   {
     slug: "skin-booster",
-    name: "스킨부스터",
+    name: "Skin Boosters",
     category: "regeneration",
     notes: [
-      "시술 후 멍이나 부종이 일시적으로 나타날 수 있습니다.",
-      "시술 당일 세안은 가능하나 메이크업은 다음 날부터 진행하시는 것을 권장하며, 시술 부위의 지압이나 경락 마사지 및 스크럽제 사용은 1주일간 삼가 주세요.",
-      "피부 상태에 따라 일시적인 트러블이 발생할 수 있습니다. 원장님 진료 후 연고나 복용약 처방으로 금방 호전되므로, 염려 마시고 편안하게 내원해 주세요.",
-      "시술 후 피부가 건조해질 수 있으므로 수분 크림과 재생 크림을 수시로 덧발라 주시고, 외출 시 자외선 차단제는 반드시 도포해 주세요.",
-      "원활한 회복과 혈액 순환 저해 예방을 위해 음주와 흡연은 최소 1주간 삼가 주세요.",
-      "사우나, 찜질방, 수영, 격한 운동은 최소 1주간 삼가 주세요.",
+      "Temporary bruising or swelling may occur after treatment.",
+      "You may cleanse your skin on the day of treatment, but we recommend waiting until the next day to apply makeup. Please avoid applying pressure, acupressure, facial massage, and exfoliating scrubs to the treated area for one week.",
+      "Mild irritation or breakouts may occur depending on your skin condition. If symptoms persist, please contact the clinic. The doctor may prescribe an ointment or oral medication if needed.",
+      "Your skin may feel dry after treatment. Apply moisturizer and a barrier-repair cream frequently, and use sunscreen whenever you go outdoors.",
+      "To support recovery and healthy circulation, please avoid alcohol and smoking for at least one week.",
+      "Please avoid saunas, steam rooms, swimming, and strenuous exercise for at least one week.",
     ],
   },
   {
     slug: "pigment-laser",
-    name: "색소 레이저 (색소, 홍조, 여드름)",
+    name: "Pigmentation Laser (Pigmentation, Redness, Acne)",
     category: "laser",
     notes: [
-      "시술 후 일시적인 붉은 기와 열감이 나타날 수 있습니다. 열감이 지속될 경우 가벼운 냉찜질을 권장합니다.",
-      "시술 당일 메이크업은 가능하나, 스크럽제 사용이나 필링은 삼가 주세요.",
-      "피부 상태에 따라 일시적인 트러블이 발생할 수 있습니다. 원장님 진료 후 연고나 복용약 처방으로 금방 호전되므로, 염려 마시고 편안하게 내원해 주세요.",
-      "시술 후 피부가 건조해질 수 있으므로 수분 크림과 재생 크림을 수시로 덧발라 주시고, 외출 시 자외선 차단제는 반드시 도포해 주세요.",
-      "치료 직후 예민해진 피부가 자외선에 노출되면 색소 침착이 발생할 수 있으므로, 외출 시 자외선 차단제 도포 및 장시간 자외선 노출은 삼가 주세요.",
-      "원활한 회복을 위해 음주와 흡연은 혈관을 확장시키고 혈액 순환을 방해하므로 최소 2주간 삼가 주세요.",
-      "사우나, 찜질방, 수영, 격한 운동은 최소 1주간 삼가 주세요.",
-      "피부 상태에 따라 일시적으로 색소가 더 진해질 수 있으나, 치료를 반복 진행하시면 점차 개선됩니다.",
-      "색소 치료는 단회 시술로 완성되지 않으므로, 꾸준한 유지 치료와 지속적인 관리를 권장합니다.",
+      "Temporary redness and warmth may occur after treatment. If the warmth persists, cool compresses may help soothe the area.",
+      "You may apply makeup on the day of treatment, but please avoid exfoliating scrubs and peels.",
+      "Mild irritation or breakouts may occur depending on your skin condition. If symptoms persist, please contact the clinic. The doctor may prescribe an ointment or oral medication if needed.",
+      "Your skin may feel dry after treatment. Apply moisturizer and a barrier-repair cream frequently, and use sunscreen whenever you go outdoors.",
+      "Skin can be more sensitive immediately after laser treatment. UV exposure may increase the risk of post-inflammatory hyperpigmentation, so apply sunscreen before going outdoors and avoid prolonged sun exposure.",
+      "To support recovery, please avoid alcohol and smoking for at least two weeks, as they can dilate blood vessels and interfere with circulation.",
+      "Please avoid saunas, steam rooms, swimming, and strenuous exercise for at least one week.",
+      "Pigmentation may temporarily appear darker depending on your skin condition, but it will gradually improve with repeated treatments.",
+      "Pigment treatment cannot be completed in a single session, so continuous maintenance treatments and ongoing care are recommended.",
     ],
   },
   {
     slug: "co2-laser",
-    name: "CO2 레이저 (점, 비립종, 사마귀, 쥐젖)",
+    name: "CO2 Laser (Moles, Milia, Warts, Skin Tags)",
     category: "laser",
     notes: [
-      "시술 후 부착해 드린 재생 테이프(듀오덤 등)는 1주일간 유지해 주세요. 시술 부위가 얕거나 넓은 경우 재생 테이프 대신 재생 연고로 대체될 수 있습니다.",
-      "재생 테이프를 부착한 상태로 세안해 주시고 물기를 충분히 건조해 주세요. 테이프가 진물을 흡수해 하얗게 부풀어 오르면 새것으로 교체해 주세요.",
-      "접촉성 피부염이나 반창고 알레르기가 있으신 분은 시술 전 미리 말씀해 주세요.",
-      "1회 시술로 완벽한 제거가 어려운 깊은 병변의 경우, 피부가 완전히 회복되는 6~8주 간격으로 리터치나 추가 시술을 권장합니다.",
-      "시술 부위의 붉은 기나 딱지는 정상적인 피부 재생 과정이며, 1~4주에 걸쳐 서서히 호전됩니다.",
-      "시술 특성상 개인의 체질에 따라 흉터나 색소 침착이 남을 수 있으므로, 이상 반응이 나타난다면 즉시 내원해 주세요.",
-      "시술 후 피부가 건조해질 수 있으므로 수분 크림과 재생 크림을 수시로 덧발라 주시고, 외출 시 자외선 차단제 도포 및 장시간 자외선 노출은 삼가 주세요.",
-      "원활한 회복을 위해 음주, 흡연, 사우나, 찜질방, 수영, 격한 운동은 최소 1주간 삼가 주세요.",
+      "Please keep the healing tape (e.g., Duoderm) applied at the clinic in place for one week. If the treated area is shallow or extensive, the tape may be replaced with healing ointment.",
+      "Please wash your face with the healing tape on and dry the area thoroughly. When the tape turns white from absorbing wound fluid, please replace it with a new one.",
+      "If you have contact dermatitis or a bandage allergy, please inform us before the procedure.",
+      "For deep lesions that cannot be completely removed in a single session, retouching or additional treatment is recommended at 6–8 week intervals, once the skin has fully recovered.",
+      "Redness or scabbing at the treated area is part of the normal skin regeneration process and will gradually improve over 1–4 weeks.",
+      "Due to the nature of the procedure, scars or hyperpigmentation may remain depending on individual skin type. If any abnormal reactions occur, please contact the clinic.",
+      "Skin may become dry after the procedure, so please apply moisturizer and barrier-repair cream frequently. When going outdoors, apply sunscreen and avoid prolonged sun exposure.",
+      "For optimal recovery, please avoid alcohol, smoking, saunas, steam rooms, swimming, and strenuous exercise for at least one week.",
     ],
   },
   {
     slug: "collagen-volume",
-    name: "콜라겐 볼륨 (쥬베룩, 스컬트라, 에스테필)",
+    name: "Collagen Volume (Juvelook, Sculptra, AestheFill, Radiesse)",
     category: "injection",
     notes: [
-      "★5-5-5 마사지★ 시술 부위의 결절(뭉침)을 예방하기 위해 5일 동안, 하루 5번, 5분씩 시술 부위를 마사지해 주세요. 이때 피부 마찰을 줄이기 위해 보습 크림을 충분히 도포한 후 진행해 주세요.",
-      "시술 후 부착해 드린 재생 테이프는 다음 날 아침까지 유지해 주세요.",
-      "시술 후 멍이나 부종이 일시적으로 나타날 수 있습니다.",
-      "시술 당일 세안과 메이크업은 가능하나, 위 안내된 5-5-5 마사지 외에 무리한 경락이나 스크럽제 사용은 1주일간 삼가 주세요.",
-      "피부 상태에 따라 일시적인 트러블이 발생할 수 있습니다. 원장님 진료 후 연고나 복용약 처방으로 금방 호전되므로, 염려 마시고 편안하게 내원해 주세요.",
-      "시술 후 피부가 건조해질 수 있으므로 수분 크림과 재생 크림을 수시로 덧발라 주시고, 외출 시 자외선 차단제는 반드시 도포해 주세요.",
-      "원활한 회복을 위해 음주와 흡연은 혈관을 확장시키고 혈액 순환을 방해하므로 최소 2주간 삼가 주세요.",
-      "사우나, 찜질방, 수영, 격한 운동은 최소 1주간 삼가 주세요.",
+      "★ 3-3-3 Massage Rule ★ To help prevent nodules (lumps) in the treated area, massage the treated area for 3 minutes, 3 times a day, for 3 days. To reduce friction on the skin, apply a generous amount of moisturizer before massaging.",
+      "Please keep the healing tape applied at the clinic in place until the next morning.",
+      "Temporary bruising or swelling may occur after the procedure.",
+      "Cleansing and makeup are permitted on the day of treatment, but other than the 3-3-3 massage described above, please avoid aggressive facial massage or exfoliating scrubs for one week.",
+      "Temporary skin irritation may occur depending on your skin condition. After consultation with the doctor, this can usually be resolved quickly with prescribed ointments or oral medication, so please contact the clinic if needed.",
+      "Skin may become dry after the procedure, so please apply moisturizer and barrier-repair cream frequently, and always use sunscreen when going outdoors.",
+      "For optimal recovery, please avoid alcohol and smoking for at least two weeks, as they may dilate blood vessels and impair circulation.",
+      "Please avoid saunas, steam rooms, swimming, and strenuous exercise for at least one week.",
     ],
   },
   {
     slug: "filler",
-    name: "필러",
+    name: "Filler",
     category: "injection",
     notes: [
-      "시술 후 멍, 부종, 붉은 기가 일시적으로 나타날 수 있습니다.",
-      "시술 당일 세안과 메이크업은 시술 3시간 이후부터 가능하나 시술 부위의 지압이나 경락 마사지, 스크럽제 사용은 삼가 주세요.",
-      "피부 상태에 따라 일시적인 트러블이 발생할 수 있습니다. 처방해 드린 약을 반드시 복용하시고, 불편감이 지속될 경우 원장님 진료 후 연고나 복용약으로 금방 호전되므로 안심하시고 내원해 주세요.",
-      "시술 부위를 과도하게 문지르거나 강한 자극을 가하면 모양이 변형될 수 있으므로 삼가 주세요. 비대칭이나 울퉁불퉁해 보이는 느낌은 부종이 가라앉는 1~2주 후부터 점차 대칭이 잡히며 자연스러워집니다.",
-      "필러 주입 부위가 압박되는 행위나 모자, 타이트한 복장 착용 등은 삼가 주세요.",
-      "입술 필러 시술 후에는 빨대 사용과 뜨겁고 자극적인 음식 섭취를 1주일간 삼가 주세요.",
-      "시술 후 피부가 건조해질 수 있으므로 수분 크림과 재생 크림을 수시로 덧발라 주시고, 외출 시 자외선 차단제는 반드시 도포해 주세요.",
-      "추가 볼륨 확보를 위한 리터치 시술이나 필러를 녹이는 시술 시 추가 비용이 발생할 수 있으므로 병원에 문의해 주세요.",
-      "시술 후 유지 기간은 주입 제품과 시술 부위, 개인의 체질 및 생활 습관에 따라 달라질 수 있습니다.",
-      "원활한 회복을 위해 음주, 흡연, 사우나, 찜질방, 수영, 격한 운동은 최소 1주간 삼가 주세요.",
+      "Temporary bruising, swelling, or redness may appear after the procedure.",
+      "Cleansing and makeup on the day of treatment are permitted starting three hours after the procedure, but please avoid acupressure, facial massage, or exfoliating scrubs on the treated area.",
+      "Temporary skin irritation may occur depending on your skin condition. Please take any prescribed medication as directed. If discomfort persists, please contact the clinic.",
+      "Excessive rubbing or strong pressure on the treated area may distort its shape, so please avoid this. Any asymmetry or unevenness will gradually settle into a more natural and symmetric appearance within 1–2 weeks as the swelling subsides.",
+      "Please avoid applying pressure to the treated area, including wearing tight hats or restrictive clothing.",
+      "After lip filler treatment, please avoid using straws and consuming hot or spicy foods for one week.",
+      "Skin may become dry after the procedure, so please apply moisturizer and barrier-repair cream frequently, and always use sunscreen when going outdoors.",
+      "Additional fees may apply for retouching procedures to add volume or for filler dissolution procedures, so please contact the clinic for further information.",
+      "The duration of results may vary depending on the injected product, treated area, individual skin type, and lifestyle habits.",
+      "For optimal recovery, please avoid alcohol, smoking, saunas, steam rooms, swimming, and strenuous exercise for at least one week.",
     ],
   },
   {
     slug: "lifting-laser",
-    name: "리프팅 레이저",
+    name: "Lifting Laser",
     category: "lifting",
     notes: [
-      "개인의 피부 특성에 따라 멍, 부종, 붉은 기가 3~4주가량 지속될 수 있습니다. 극심한 통증이나 심한 불편감이 지속될 경우 병원으로 연락 후 내원해 주세요.",
-      "시술 당일 메이크업은 가능하나, 스크럽제 사용이나 필링은 삼가 주세요.",
-      "피부 상태에 따라 일시적인 트러블이 발생할 수 있습니다. 원장님 진료 후 연고나 복용약 처방으로 금방 호전되므로, 염려 마시고 편안하게 내원해 주세요.",
-      "시술 후 피부가 건조해질 수 있으므로 수분 크림과 재생 크림을 수시로 덧발라 주시고, 외출 시 자외선 차단제는 반드시 도포해 주세요.",
-      "원활한 회복을 위해 음주와 흡연은 혈관을 확장시키고 혈액 순환을 방해하므로 최소 2주간 삼가 주세요.",
-      "사우나, 찜질방, 수영, 격한 운동은 최소 1주간 삼가 주세요.",
+      "Depending on your skin type, bruising, swelling, or redness may persist for 3–4 weeks. If you experience severe pain or significant discomfort, please contact the clinic for further evaluation.",
+      "Makeup is permitted on the day of treatment, but please avoid exfoliating scrubs and peels.",
+      "Temporary skin irritation may occur depending on your skin condition. After consultation with the doctor, this can usually be resolved quickly with prescribed ointments or oral medication, so please contact the clinic if needed.",
+      "Skin may become dry after the procedure, so please apply moisturizer and barrier-repair cream frequently, and always use sunscreen when going outdoors.",
+      "For optimal recovery, please avoid alcohol and smoking for at least two weeks, as they may dilate blood vessels and impair circulation.",
+      "Please avoid saunas, steam rooms, swimming, and strenuous exercise for at least one week.",
     ],
   },
   {
     slug: "thread-lifting",
-    name: "실리프팅",
+    name: "Thread Lifting",
     category: "lifting",
     notes: [
-      "시술 후 멍, 부종, 홍반(붉은 기)이 발생할 수 있습니다. 대부분 1~2주 이내에 소실되나 개인차에 따라 최대 4주까지 지속될 수 있습니다.",
-      "시술 당일부터 가벼운 물세안은 가능하나, 피부 안정을 위해 세안과 메이크업은 다음 날부터 진행하시는 것을 권장합니다.",
-      "원활한 회복을 위해 음주, 흡연, 사우나, 찜질방, 수영, 격한 운동은 최소 1주간 삼가 주세요.",
-      "시술 후 1~2주간 입을 무리하게 크게 벌리지 않도록 주의하시고, 취침 시 엎드리지 마시고 바른 자세로 누워 주무시기 바랍니다.",
-      "표정을 짓거나 세안 및 식사 시에 느껴지는 이물감, 통증, 당기는 느낌은 4~8주 내에 점차 호전되는 자연스러운 현상입니다.",
-      "주입된 실이 노출되거나 불편감이 비정상적으로 지속될 경우, 즉시 병원으로 연락 후 내원해 주세요.",
+      "Bruising, swelling, or erythema (redness) may occur after the procedure. Most cases resolve within 1–2 weeks, but symptoms may last up to 4 weeks depending on individual variation.",
+      "Light rinsing with water is permitted from the day of treatment, but for skin stability, we recommend starting full cleansing and makeup the following day.",
+      "For optimal recovery, please avoid alcohol, smoking, saunas, steam rooms, swimming, and strenuous exercise for at least one week.",
+      "Please avoid opening your mouth too widely for 1–2 weeks after the procedure. When sleeping, avoid lying face down and sleep on your back whenever possible.",
+      "Foreign body sensation, pain, or tightness felt during facial expressions, cleansing, or eating is a normal part of the healing process and will gradually improve within 4–8 weeks.",
+      "If the inserted threads become exposed or discomfort persists abnormally, please contact the clinic immediately.",
     ],
   },
   {
     slug: "skincare",
-    name: "피부관리 (필링, 압출, 염증주사)",
+    name: "Skin Care (Peeling, Extraction, Anti-inflammatory Injection)",
     category: "regeneration",
     notes: [
-      "개인의 피부 특성에 따라 일시적인 가려움, 화끈거림, 붉은 기가 발생할 수 있으나 1~2일 내에 진정됩니다.",
-      "시술 당일 가벼운 세안 및 메이크업은 가능합니다.",
-      "피부 상태에 따라 일시적인 트러블이 발생하거나 각질, 딱지가 생길 수 있습니다. 원장님 진료 후 연고나 복용약 처방으로 금방 호전되므로, 염려 마시고 편안하게 내원해 주세요.",
-      "시술 후 올라오는 각질은 손으로 억지로 뜯어내지 마시고, 자연스럽게 탈락할 수 있도록 보습 크림만 충분히 덧발라 주세요.",
-      "[염증 주사] 주사 부위에 일시적인 붉은 기가 생길 수 있으며, 염증이 심할 경우 한 번에 가라앉지 않을 수 있습니다. 동일한 부위의 추가 시술이 필요한 경우 최소 1주일의 간격을 두고 내원하시기 바랍니다.",
-      "원활한 회복을 위해 음주, 흡연, 사우나, 찜질방, 수영, 격한 운동은 최소 1주간 삼가 주세요.",
-      "수분 크림과 재생 크림을 자주 발라 피부 장벽을 보호해 주시고, 외출 시 자외선 차단제는 반드시 도포해 주세요.",
+      "Depending on your skin type, temporary itching, burning sensation, or redness may occur, but these symptoms typically subside within 1–2 days.",
+      "Light cleansing and makeup are permitted on the day of treatment.",
+      "Temporary skin irritation, flaking, or scabbing may occur depending on your skin condition. After consultation with the doctor, this can usually be resolved quickly with prescribed ointments or oral medication, so please contact the clinic if needed.",
+      "Do not forcibly peel off flaking skin that develops after the procedure. Apply moisturizer generously so the flakes can shed naturally.",
+      "[Anti-inflammatory Injection] Temporary redness may appear at the injection site, and severe inflammation may not subside after a single session. If additional treatment is needed in the same area, please allow at least one week between visits.",
+      "For optimal recovery, please avoid alcohol, smoking, saunas, steam rooms, swimming, and strenuous exercise for at least one week.",
+      "Apply moisturizer and barrier-repair cream frequently to protect your skin barrier, and always use sunscreen when going outdoors.",
     ],
   },
 ];
@@ -166,11 +155,6 @@ export function getTreatment(slug: string): Treatment | undefined {
   return treatments.find((t) => t.slug === slug);
 }
 
-/**
- * "색소 레이저 (색소, 홍조, 여드름)" 같은 시술명을
- * { main: "색소 레이저", sub: "(색소, 홍조, 여드름)" } 로 분리.
- * 괄호가 없으면 sub는 null.
- */
 export function splitName(name: string): { main: string; sub: string | null } {
   const m = name.match(/^([^(]+?)\s*(\(.+\))\s*$/);
   if (!m) return { main: name, sub: null };
