@@ -35,7 +35,7 @@ export const treatments: Treatment[] = [
   },
   {
     slug: "skin-booster",
-    name: "Skin Boosters",
+    name: "Re2O / Skin Boosters",
     category: "regeneration",
     notes: [
       "Temporary bruising or swelling may occur after treatment.",
