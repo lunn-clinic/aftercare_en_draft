@@ -114,7 +114,7 @@ export const treatments: Treatment[] = [
     name: "Lifting Laser",
     category: "lifting",
     notes: [
-      "Depending on your skin type, bruising, swelling, or redness may persist for 3–4 weeks. If you experience severe pain or significant discomfort, please contact the clinic for further evaluation.",
+      "Depending on your skin type, swelling or redness may persist for 3–4 weeks. If you experience severe pain or significant discomfort, please contact the clinic for further evaluation.",
       "Makeup is permitted on the day of treatment, but please avoid exfoliating scrubs and peels.",
       "Temporary skin irritation may occur depending on your skin condition. After consultation with the doctor, this can usually be resolved quickly with prescribed ointments or oral medication, so please contact the clinic if needed.",
       "Skin may become dry after the procedure, so please apply moisturizer and barrier-repair cream frequently, and always use sunscreen when going outdoors.",
