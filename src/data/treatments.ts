@@ -33,7 +33,7 @@ export const treatments: Treatment[] = [
     name: "Botox",
     category: "injection",
     notes: [
-      "Temporary bruising or swelling may occur after treatment. (Downtime: 1–2 weeks)",
+      "Temporary bruising or swelling may occur after treatment.",
       "You may cleanse your skin and apply makeup on the day of treatment, but please avoid applying pressure, acupressure, facial massage, and exfoliating scrubs to the treated area.",
       "Results usually begin to appear within 1–2 weeks for wrinkles and chin dimpling correction, and after 2–3 weeks for body areas such as the trapezius or calves. Individual results may vary.",
       "Muscles adjacent to the treated area may appear more prominent after Botox due to the relative reduction in muscle activity. This can often be adjusted with a simple follow-up treatment, so please contact the clinic if you have any concerns.",
@@ -49,7 +49,7 @@ export const treatments: Treatment[] = [
     intro:
       "Re2O is a simple skin booster that requires no massage and does not add volume. Please refer to the skin booster aftercare instructions below.",
     notes: [
-      "Temporary bruising or swelling may occur after treatment.",
+      "Temporary bruising or swelling may occur after treatment. (Downtime: 1–2 weeks)",
       "You may cleanse your skin on the day of treatment, but we recommend waiting until the next day to apply makeup. Please avoid applying pressure, acupressure, facial massage, and exfoliating scrubs to the treated area for one week.",
       "Mild irritation or breakouts may occur depending on your skin condition. If symptoms persist, please contact the clinic. The doctor may prescribe an ointment or oral medication if needed.",
       "Your skin may feel dry after treatment. Apply moisturizer and a barrier-repair cream frequently, and use sunscreen whenever you go outdoors.",
@@ -99,7 +99,6 @@ export const treatments: Treatment[] = [
       "Cleansing and makeup are permitted on the day of treatment, but other than the 3-3-3 massage described above, please avoid aggressive facial massage or exfoliating scrubs for one week.",
       "Temporary skin irritation may occur depending on your skin condition. After consultation with the doctor, this can usually be resolved quickly with prescribed ointments or oral medication, so please contact the clinic if needed.",
       "Skin may become dry after the procedure, so please apply moisturizer and barrier-repair cream frequently, and always use sunscreen when going outdoors.",
-      "For about 1–2 weeks after treatment, please avoid washing your face with cold water and using cold packs.",
       "For optimal recovery, please avoid alcohol and smoking for at least two weeks, as they may dilate blood vessels and impair circulation.",
       "Please avoid saunas, steam rooms, swimming, and strenuous exercise for at least one week.",
     ],
@@ -130,6 +129,7 @@ export const treatments: Treatment[] = [
       "Makeup is permitted from 3–4 hours after treatment on the same day, but please avoid exfoliating scrubs and peels.",
       "Temporary skin irritation may occur depending on your skin condition. After consultation with the doctor, this can usually be resolved quickly with prescribed ointments or oral medication, so please contact the clinic if needed.",
       "Skin may become dry after the procedure, so please apply moisturizer and barrier-repair cream frequently, and always use sunscreen when going outdoors.",
+      "For about 1–2 weeks after treatment, please avoid washing your face with cold water and using cold packs.",
       "For optimal recovery, please avoid alcohol and smoking for at least two weeks, as they may dilate blood vessels and impair circulation.",
       "Please avoid saunas, steam rooms, swimming, and strenuous exercise for at least one week.",
     ],
